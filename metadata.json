@@ -1,0 +1,8 @@
+{
+  "name": "EduMatrix - Hệ Thống Quản Lý Thi Trực Tuyến",
+  "description": "Một hệ thống toàn diện cho phép giáo viên quản lý kho câu hỏi theo ma trận, tạo đề thi tự động và học sinh làm bài thi trực tuyến với giao diện hiện đại.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
